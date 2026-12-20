@@ -30,7 +30,18 @@ Copy your SVG line art file (e.g. `yourfilename.svg`) into the `./input` folder,
 python draw.py -i input/yourfilename.svg --render --render-type mp4
 ```
 
-Your mp4/gif will be available in the `./output` folder (e.g. as `yourfilename.mp4`).
+This saves the video to `output/yourfilename.mp4`.
+
+### Render an animated GIF
+
+Install [ImageMagick](https://imagemagick.org/script/download.php), then run
+this command from the project root to render the included sample in 120 frames.
+
+```sh
+python draw.py -i input/sample.svg --render --render-type gif --steps 120 --num-terms 120
+```
+
+The animation is saved to `output/sample.gif`.
 
 ## How does it work?
 
